@@ -41,7 +41,7 @@ I am interested in exploiting (hidden) structures and symmetries in machine lear
 ### Selected Papers
 
 - Improving optimizers Shampoo and SOAP via natural-gradient descent (ICLR 2026):
-  [Paper](https://arxiv.org/abs/2509.03378), [Code](https://github.com/yorkerlin/KL-Methods)
+  [Paper](https://arxiv.org/abs/2509.03378), [Code](https://github.com/yorkerlin/KL-Methods), [Slides](https://docs.google.com/presentation/d/1IRqFkbPbWaGtYB3JNHdbxyq8x-yW7nE5pXQK1Mdny0Y/edit?usp=sharing)
 - Adaptive gradient methods as natural-gradient descent (ICML 2024):
   [Paper](https://arxiv.org/abs/2402.03496), [Code](https://github.com/yorkerlin/remove-the-square-root)
 - Natural-gradient descent for exponential-family mixtures (ICML 2019):
