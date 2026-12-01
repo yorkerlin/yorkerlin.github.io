@@ -8,7 +8,7 @@ title: Papers - Wu Lin
 For natural-gradient (NG) methods:
 
 - Improving optimizers Shampoo and SOAP via Riemannian/proximal gradient descent (ICLR 2026):
-  [Paper](https://arxiv.org/abs/2509.03378), [Code](https://github.com/yorkerlin/KL-Methods)
+  [Paper](https://arxiv.org/abs/2509.03378), [Code](https://github.com/yorkerlin/KL-Methods), [Slides](https://docs.google.com/presentation/d/1Hd7bM3Al0d1eLqHCuCjxH0fF7_dRRh_7CGoN2_J1W8k/edit?usp=sharing)
 
 - Adaptive gradient methods as NG descent (ICML 2024):
   [Paper](https://arxiv.org/abs/2402.03496), [Code](https://github.com/yorkerlin/remove-the-square-root)
